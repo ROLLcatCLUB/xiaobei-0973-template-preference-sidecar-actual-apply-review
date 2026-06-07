@@ -1,0 +1,17 @@
+{
+  "stage_id": "0973A_TEMPLATE_PREFERENCE_STORE_SIDECAR_ACTUAL_APPLY_OR_HOLD_SCOPE_CONTRACT",
+  "final_status": "CONTRACT_PASS",
+  "zip_file": "template_preference_store_sidecar_actual_apply_or_hold_scope_contract_0973A_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/template_preference_store_sidecar_actual_apply_or_hold_scope_contract_0973A.md",
+    "docs/foundation/template_preference_store_sidecar_actual_apply_or_hold_scope_contract_0973A.json",
+    "scripts/validate_template_preference_store_sidecar_actual_apply_or_hold_scope_contract_0973A.py",
+    "reports/0973A_TEMPLATE_PREFERENCE_STORE_SIDECAR_ACTUAL_APPLY_OR_HOLD_SCOPE_CONTRACT_20260607_090724/template_preference_store_sidecar_actual_apply_or_hold_scope_contract_0973A_result.json",
+    "reports/0973A_TEMPLATE_PREFERENCE_STORE_SIDECAR_ACTUAL_APPLY_OR_HOLD_SCOPE_CONTRACT_20260607_090724/template_preference_store_sidecar_actual_apply_or_hold_scope_contract_0973A_checklist.json",
+    "reports/0973A_TEMPLATE_PREFERENCE_STORE_SIDECAR_ACTUAL_APPLY_OR_HOLD_SCOPE_CONTRACT_20260607_090724/template_preference_store_sidecar_actual_apply_or_hold_scope_contract_0973A_report.md",
+    "reports/0973A_TEMPLATE_PREFERENCE_STORE_SIDECAR_ACTUAL_APPLY_OR_HOLD_SCOPE_CONTRACT_20260607_090724/template_preference_store_sidecar_actual_apply_or_hold_scope_contract_0973A_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true
+}

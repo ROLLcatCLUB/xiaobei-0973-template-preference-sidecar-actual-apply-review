@@ -1,0 +1,18 @@
+{
+  "stage_id": "0973B_TEMPLATE_PREFERENCE_STORE_SIDECAR_ACTUAL_APPLY_PREFLIGHT_FINAL",
+  "final_status": "PASS",
+  "zip_file": "template_preference_store_sidecar_actual_apply_preflight_final_0973B_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/template_preference_store_sidecar_actual_apply_preflight_final_0973B.md",
+    "docs/foundation/template_preference_store_sidecar_actual_apply_preflight_final_0973B.json",
+    "outputs/template_preference_sidecar_0973B/final_preflight_0973B.json",
+    "scripts/validate_template_preference_store_sidecar_actual_apply_preflight_final_0973B.py",
+    "reports/0973B_TEMPLATE_PREFERENCE_STORE_SIDECAR_ACTUAL_APPLY_PREFLIGHT_FINAL_20260607_090724/template_preference_store_sidecar_actual_apply_preflight_final_0973B_result.json",
+    "reports/0973B_TEMPLATE_PREFERENCE_STORE_SIDECAR_ACTUAL_APPLY_PREFLIGHT_FINAL_20260607_090724/template_preference_store_sidecar_actual_apply_preflight_final_0973B_checklist.json",
+    "reports/0973B_TEMPLATE_PREFERENCE_STORE_SIDECAR_ACTUAL_APPLY_PREFLIGHT_FINAL_20260607_090724/template_preference_store_sidecar_actual_apply_preflight_final_0973B_report.md",
+    "reports/0973B_TEMPLATE_PREFERENCE_STORE_SIDECAR_ACTUAL_APPLY_PREFLIGHT_FINAL_20260607_090724/template_preference_store_sidecar_actual_apply_preflight_final_0973B_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true
+}
